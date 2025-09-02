@@ -1,0 +1,101 @@
+.pokedex-card {
+  position: relative;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);color: white;
+  transition: transform 0.2s;
+  cursor: pointer;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.pokedex-card::before {
+  content: '';
+  background-image: url('../assets/images/pokeball-white.png');
+  background-size: contain;
+  background-position: center;
+  opacity: 0.1;
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  transform: translateY(-50%);
+  width: 100px;
+  height: 100px;
+}
+
+.pokedex-card:hover {
+  transform: translateY(-5px);
+}
+
+.pokedex-card.type-normal { background-color: #A8A77A; }
+.pokedex-card.type-fire { background-color: #EE8130; }
+.pokedex-card.type-water { background-color: #6390F0; }
+.pokedex-card.type-electric { background-color: #F7D02C; }
+.pokedex-card.type-grass { background-color: #7AC74C; }
+.pokedex-card.type-ice { background-color: #96D9D6; }
+.pokedex-card.type-fighting { background-color: #C22E28; }
+.pokedex-card.type-poison { background-color: #A33EA1; }
+.pokedex-card.type-psychic { background-color: #F95587; }
+.pokedex-card.type-bug { background-color: #A6B91A; }
+.pokedex-card.type-rock { background-color: #B6A136; }
+.pokedex-card.type-ghost { background-color: #735797; }
+.pokedex-card.type-dragon { background-color: #6F35FC; }
+.pokedex-card.type-dark { background-color: #705746; }
+.pokedex-card.type-steel { background-color: #B7B7CE; }
+.pokedex-card.type-fairy { background-color: #D685AD; }
+.pokedex-card.type-ground { background-color: #E2BF65; }
+.pokedex-card.type-flying { background-color: #A98FF3; }
+
+.card-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.pokemon-image {
+  height: auto;
+  width: 70px;
+  margin-left: 10px;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  flex-grow: 1;
+  text-align: left;
+  max-width: 50%;
+}
+
+.pokemon-name {
+  text-transform: capitalize;
+  font-weight: bold;
+  font-size: 1rem;
+  margin: 0;
+  color: #fff;
+}
+
+.pokemon-types {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  margin-top: 5px;
+  text-decoration: none;
+}
+
+.pokemon-type {
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 0.7em;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.pokedex-card-link {
+  text-decoration: none;
+  color: inherit;
+}
